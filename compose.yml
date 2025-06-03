@@ -3,7 +3,7 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "11"
+      VERSION: "7u"
     devices:
       - /dev/kvm
       - /dev/net/tun
@@ -15,5 +15,5 @@ services:
       - 3389:3389/udp
     volumes:
       - ./windows:/storage
-    restart: always
+    restart: false
     stop_grace_period: 2m
