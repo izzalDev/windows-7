@@ -3,7 +3,7 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "7u"
+      VERSION: "https://archive.org/download/win7ultsp1superlitex64/Win7Ult-SP1-SuperLite-x64.iso"
     devices:
       - /dev/kvm
       - /dev/net/tun
